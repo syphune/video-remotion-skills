@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Knowledge Video"
+  short_description: "Create intuitive educational Remotion videos"
+  default_prompt: "Turn this topic into a creative, easy-to-understand educational video with Remotion."
