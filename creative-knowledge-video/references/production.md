@@ -14,4 +14,13 @@ Why: a reader scans compact written conventions (abbreviations, units, symbols, 
 
 How to judge a token: if the voice might not say it the way a fluent narrator would, write it in the spoken text as it should sound, in full words, and keep the conventional written form on screen. If the voice already says it well, both renderings can be identical; prefer the real word over invented phonetic respelling whenever the voice can pronounce the real word. Pronunciation depends on the voice and engine, so recheck hard tokens with a short sample whenever the voice changes, and listen or transcribe when tools allow; otherwise report the hard tokens as unverified.
 
+For Vietnamese narration, derive the spoken text with the shared pipeline in `references/vi-tts.md` (lexicon, `scripts/vi-tts-prep.mjs`, ASR round-trip check) instead of hand-spelling terms per project.
+
 Boundaries: the spoken text may not add, drop or soften a claim, number or caveat that the display text carries. On-screen captions and subtitle files use the display text; audio and all timing come from the spoken text, measured on the generated audio.
+
+## Memory and CPU budget
+Rendering is the memory-heavy step: each Remotion process bundles the project with webpack (about 1 GB resident) and drives a headless browser with one tab per unit of concurrency. Running many of these at once, or several projects in parallel, exhausts RAM and can kill the host session and every agent in it.
+
+- Bundle once per code change, then render from the bundle: `npx remotion bundle src/index.ts --out-dir=out/bundle`, then `npx remotion still out/bundle <id> ...` or `npx remotion render out/bundle <id> ...`. Never loop `remotion still src/index.ts` over many frames: every call re-bundles. Measured on this pipeline: a still from the entry file peaked near 1 GB; from a prebuilt bundle about 170 MB and under a tenth of the time.
+- Cap render concurrency (`--concurrency=2` on a laptop-class machine) and run heavy jobs one at a time per agent: no background renders, no `&`, no Remotion Studio or other long-running servers inside an automated run.
+- Check free memory before a heavy job (macOS `memory_pressure`, Linux `MemAvailable` in `/proc/meminfo`) and wait rather than start when it is low. Kill leftover render or browser processes you started before finishing.

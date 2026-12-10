@@ -9,6 +9,8 @@ At invocation, identify available filesystem, shell, network, browser, vision, a
 ## Single-agent or multi-agent
 Single agent: run every role in SKILL.md sequentially, maintaining artifacts and doing a distinct critique pass. Multi-agent: delegate creative, production and critique roles if native delegation exists; do not require any specific delegation mechanism. Pass file paths and explicit acceptance criteria, not hidden conversational state. Keep one orchestrator responsible for final integration. Provide the novice critic only the actual teaching artifact and comprehension questions without answers. Keep expected answers with the orchestrator.
 
+Several videos in parallel: the orchestrator owns the machine budget. Install dependencies once in a shared parent folder and symlink each project's `node_modules` to it instead of installing per project. Give every agent the same machine-wide limiter for heavy jobs (a lock with a small fixed number of slots, e.g. 2 on an 8-core/32 GB machine, that also waits while free memory is low) and require the bundle-once rule from `production.md`. Size the slot count to RAM, not to the number of agents; more agents only lengthen the queue. Before reporting progress after an interruption, check each project folder and the lock state rather than assuming work landed.
+
 ## Handoff contract
 - Research/teaching -> creative: research.md (facts, sources, audience, misconception, objective, questions and expected answers).
 - Creative -> production: concepts.md, storyboard.json, narration.txt; preserve chosen visual metaphor, causal mechanism and accuracy caveats.

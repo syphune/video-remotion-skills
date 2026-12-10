@@ -1,0 +1,441 @@
+LOW 0.64  active
+       said : Thuật ngữ ếch tiv, thuật ngữ ếch tiv.
+       heard: thuộc ngự ít đi, thuộc ngự ít đi.
+LOW 0.73  antirez
+       said : Thuật ngữ an ti rét, thuật ngữ an ti rét.
+       heard: thuộc ngữ Antidek, thuộc ngữ Antidek.
+LOW 0.74  apply
+       said : Thuật ngữ ợp lai, thuật ngữ ợp lai.
+       heard: thuộc ngữ up like, thuộc ngữ up like.
+LOW 0.54  at least once
+       said : Thuật ngữ át lít oan, thuật ngữ át lít oan.
+       heard: thuộc ngự ác lít quanh.
+LOW 0.54  at-least-once
+       said : Thuật ngữ át lít oan, thuật ngữ át lít oan.
+       heard: thuộc ngự ác lít quanh.
+LOW 0.45  aurora
+       said : Thuật ngữ ao rô ra, thuật ngữ ao rô ra.
+       heard: thuộc ngữ AUROTA
+LOW 0.44  auto scaling
+       said : Thuật ngữ ô tô xkê linh, thuật ngữ ô tô xkê linh.
+       heard: thuộc ngữ auto-cellin
+LOW 0.53  availability zone
+       said : Thuật ngữ ờ vê lờ bi li ti zôn, thuật ngữ ờ vê lờ bi li ti zôn.
+       heard: thuộc ngữ ờ ve lờ Billy T. John.
+LOW 0.51  aws
+       said : Thuật ngữ ây đáp liu ét, thuật ngữ ây đáp liu ét.
+       heard: thuộc ngữ AWX, thuộc ngữ AWX.
+LOW 0.45  az
+       said : Thuật ngữ ây zi, thuật ngữ ây zi.
+       heard: thuộc ngữ A.D.
+LOW 0.74  backend
+       said : Thuật ngữ bách en, thuật ngữ bách en.
+       heard: thuộc ngữ bắt an, thuộc ngữ bắt an.
+LOW 0.74  backoff
+       said : Thuật ngữ bách óp, thuật ngữ bách óp.
+       heard: thuộc ngữ bắt óc, thuộc ngữ bắt óc.
+LOW 0.65  backpressure
+       said : Thuật ngữ bách pré sơ, thuật ngữ bách pré sơ.
+       heard: Phục ngữ bắt pressure, phục ngữ bắt pressure.
+LOW 0.54  broker
+       said : Thuật ngữ brô cơ, thuật ngữ brô cơ.
+       heard: thuộc ngữ Broca
+LOW 0.58  ci/cd
+       said : Thuật ngữ xi ai xi đi, thuật ngữ xi ai xi đi.
+       heard: thuộc ngữ CICD thuộc ngữ CICD
+LOW 0.35  cli
+       said : Thuật ngữ xi eo ai, thuật ngữ xi eo ai.
+       heard: thuộc ngữ CROI
+LOW 0.67  cloudwatch
+       said : Thuật ngữ clao oót, thuật ngữ clao oót.
+       heard: thuộc ngưỡng cái lao óc, thuộc ngưỡng cái lao óc.
+LOW 0.72  collections
+       said : Thuật ngữ cô léc sần, thuật ngữ cô léc sần.
+       heard: Phật ngữ collection, Phật ngữ collection.
+LOW 0.58  committed
+       said : Thuật ngữ cơ mít tịt, thuật ngữ cơ mít tịt.
+       heard: thuộc ngữ cơ mít tịch
+LOW 0.58  covering
+       said : Thuật ngữ cáp vơ rinh, thuật ngữ cáp vơ rinh.
+       heard: thuộc ngữ cáp vơ trình.
+LOW 0.53  cpu
+       said : Thuật ngữ xi pi diu, thuật ngữ xi pi diu.
+       heard: Phục ngữ cpv, Phục ngữ cpv.
+LOW 0.59  csrf
+       said : Thuật ngữ xi ét a ếch, thuật ngữ xi ét a ếch.
+       heard: thuộc ngữ CXAS, thuộc ngữ CXI.
+LOW 0.73  database
+       said : Thuật ngữ đa ta bêx, thuật ngữ đa ta bêx.
+       heard: thuộc ngữ Databit thuộc ngữ Databit
+LOW 0.71  deadline
+       said : Thuật ngữ đét lai, thuật ngữ đét lai.
+       heard: Thuộc ngữ Deathly. Thuộc ngữ Deathly.
+LOW 0.58  deployment
+       said : Thuật ngữ đi ploi mần, thuật ngữ đi ploi mần.
+       heard: thuộc ngữ đip lôi mừng.
+LOW 0.74  direct
+       said : Thuật ngữ đi rếch, thuật ngữ đi rếch.
+       heard: Phục ngữ đi chết! Phục ngữ đi chết!
+LOW 0.66  dlx
+       said : Thuật ngữ đi eo ếch, thuật ngữ đi eo ếch.
+       heard: Phục ngữ đi out! Phục ngữ đi out!
+LOW 0.66  dns
+       said : Thuật ngữ đi en ét, thuật ngữ đi en ét.
+       heard: thuộc ngữ DNF, thuộc ngữ DNF.
+LOW 0.43  ec2
+       said : Thuật ngữ i xi tu, thuật ngữ i xi tu.
+       heard: thuộc ngữ e-situ
+LOW 0.69  exchange
+       said : Thuật ngữ ích xờ chen, thuật ngữ ích xờ chen.
+       heard: thuộc ngữ xa chân, thuộc ngữ xa chân.
+LOW 0.59  failover
+       said : Thuật ngữ phêu ô vơ, thuật ngữ phêu ô vơ.
+       heard: thuộc ngữ fail over, thuộc ngữ fail over.
+LOW 0.66  follower
+       said : Thuật ngữ phô lô ơ, thuật ngữ phô lô ơ.
+       heard: thuộc ngữ follow-up, thuộc ngữ follow-up.
+LOW 0.71  for update
+       said : Thuật ngữ phò ập đết, thuật ngữ phò ập đết.
+       heard: thuộc ngữ phò update, thuộc ngữ phò update.
+LOW 0.68  framework
+       said : Thuật ngữ phrêm oớc, thuật ngữ phrêm oớc.
+       heard: thuộc ngữ phim ất, thuộc ngữ phim ất.
+LOW 0.74  gc
+       said : Thuật ngữ gi xi, thuật ngữ gi xi.
+       heard: thuộc nữ ghi si, thuộc nữ ghi si.
+LOW 0.59  gpu
+       said : Thuật ngữ gi pi diu, thuật ngữ gi pi diu.
+       heard: Phục ngữ GPV, Phục ngữ GPV.
+LOW 0.40  grpc
+       said : Thuật ngữ gi a pi xi, thuật ngữ gi a pi xi.
+       heard: thuộc ngữ GAPC
+LOW 0.60  grpc-web
+       said : Thuật ngữ gi a pi xi oép, thuật ngữ gi a pi xi oép.
+       heard: thuộc ngưỡi ghi apc web, thuộc ngưỡi ghi apc web.
+LOW 0.69  health check
+       said : Thuật ngữ hen chéc, thuật ngữ hen chéc.
+       heard: thuộc ngữ hành trách, thuộc ngữ hành trách.
+LOW 0.64  hmac
+       said : Thuật ngữ ếch mác, thuật ngữ ếch mác.
+       heard: Phục ngự ất mắt! Phục ngự ất mắt!
+LOW 0.72  http
+       said : Thuật ngữ ếch ti ti pi, thuật ngữ ếch ti ti pi.
+       heard: thuộc ngự ích TTP, thuộc ngự ích TTP.
+LOW 0.61  http/2
+       said : Thuật ngữ ếch ti ti pi hai, thuật ngữ ếch ti ti pi hai.
+       heard: thuộc ngữ ết ttp2, thuộc ngữ ết ttp2.
+LOW 0.63  https
+       said : Thuật ngữ ếch ti ti pi ét, thuật ngữ ếch ti ti pi ét.
+       heard: thuộc ngự ết ttps, thuộc ngự ết ttps.
+LOW 0.72  iam
+       said : Thuật ngữ ai ây em, thuật ngữ ai ây em.
+       heard: thuộc ngữ AAM, thuộc ngữ AAM.
+LOW 0.74  index
+       said : Thuật ngữ in đếch, thuật ngữ in đếch.
+       heard: thuộc ngữ in đất, thuộc ngữ in đất.
+LOW 0.74  indexes
+       said : Thuật ngữ in đếch, thuật ngữ in đếch.
+       heard: thuộc ngữ in đất, thuộc ngữ in đất.
+LOW 0.71  insert
+       said : Thuật ngữ in xớt, thuật ngữ in xớt.
+       heard: thuộc ngữ in sức, thuộc ngữ in sức.
+LOW 0.66  issue
+       said : Thuật ngữ í xiu, thuật ngữ í xiu.
+       heard: thuộc ngữ ý siêu, thuộc ngữ ý siêu.
+LOW 0.56  jitter
+       said : Thuật ngữ gít tơ, thuật ngữ gít tơ.
+       heard: thuộc ngữ giết ta
+LOW 0.49  key
+       said : Thuật ngữ ki, thuật ngữ ki.
+       heard: thuộc ngữ ký
+LOW 0.57  lambda
+       said : Thuật ngữ lam đa, thuật ngữ lam đa.
+       heard: thuộc ngữ Lam Đa
+LOW 0.74  leader
+       said : Thuật ngữ lí đơ, thuật ngữ lí đơ.
+       heard: thuộc ngữ lý đa, thuộc ngữ lý đa.
+LOW 0.70  list
+       said : Thuật ngữ lít, thuật ngữ lít.
+       heard: thuộc nữ lịch thuộc nữ lịch
+LOW 0.74  load balancer
+       said : Thuật ngữ lốt ba lân xơ, thuật ngữ lốt ba lân xơ.
+       heard: thuộc ngưỡi lúc ba lưng xơ, thuộc ngưỡi lúc ba lưng xơ.
+LOW 0.74  locking
+       said : Thuật ngữ lốc king, thuật ngữ lốc king.
+       heard: thuộc ngữ login thuộc ngữ login
+LOW 0.42  lru
+       said : Thuật ngữ eo a diu, thuật ngữ eo a diu.
+       heard: thuộc ngữ L.I.U.
+LOW 0.50  mb
+       said : Thuật ngữ mê ga bai, thuật ngữ mê ga bai.
+       heard: thuộc ngữ MEGA-BY
+LOW 0.64  merge
+       said : Thuật ngữ mớc, thuật ngữ mớc.
+       heard: thuộc ngưỡng mắt, thuộc ngưỡng mắt.
+LOW 0.68  metric
+       said : Thuật ngữ mét rích, thuật ngữ mét rích.
+       heard: thuộc ngữ magic, thuộc ngữ magic.
+LOW 0.68  metrics
+       said : Thuật ngữ mét rích, thuật ngữ mét rích.
+       heard: thuộc ngữ magic, thuộc ngữ magic.
+LOW 0.74  mili
+       said : Thuật ngữ mi li, thuật ngữ mi li.
+       heard: thuộc ngữ mê ly, thuộc ngữ mê ly.
+LOW 0.47  multi-az
+       said : Thuật ngữ mơ ti ây zi, thuật ngữ mơ ti ây zi.
+       heard: thuộc ngữ mơ TAG
+LOW 0.61  mysql
+       said : Thuật ngữ mai ét kiu eo, thuật ngữ mai ét kiu eo.
+       heard: thuộc ngữ mai sql, thuộc ngữ mai sql.
+LOW 0.68  next
+       said : Thuật ngữ nếch, thuật ngữ nếch.
+       heard: thuộc ngữ nát thuộc ngữ nát
+LOW 0.70  next-key
+       said : Thuật ngữ nếch ki, thuật ngữ nếch ki.
+       heard: Phục ngữ nát kì! Phục ngữ nát kì!
+LOW 0.72  next-key lock
+       said : Thuật ngữ nếch ki lốc, thuật ngữ nếch ki lốc.
+       heard: thuộc ngữ net-key-log thuộc ngữ net-key-log.
+LOW 0.74  nfd
+       said : Thuật ngữ en ép đi, thuật ngữ en ép đi.
+       heard: thuộc ngữ NF đi, thuộc ngữ NF đi.
+LOW 0.49  nginx
+       said : Thuật ngữ en jin ếch, thuật ngữ en jin ếch.
+       heard: thuộc ngữ An Vinh Êt.
+LOW 0.68  nx
+       said : Thuật ngữ en ếch, thuật ngữ en ếch.
+       heard: thuộc ngữ n ít! thuộc ngữ n ít!
+LOW 0.70  object
+       said : Thuật ngữ óp gếch, thuật ngữ óp gếch.
+       heard: thuộc ngữ opgit thuộc ngữ opgit
+LOW 0.48  orm
+       said : Thuật ngữ ô a em, thuật ngữ ô a em.
+       heard: thuộc ngữ OAM
+LOW 0.74  p99
+       said : Thuật ngữ pi chín chín, thuật ngữ pi chín chín.
+       heard: Phật ngữ biến chính, Phật ngữ biến chính.
+LOW 0.74  palindrome
+       said : Thuật ngữ pa lin đrôm, thuật ngữ pa lin đrôm.
+       heard: thuộc ngữ 3 lính rôn, thuộc ngữ 3 lính rôn.
+LOW 0.44  partition
+       said : Thuật ngữ pa ti sần, thuật ngữ pa ti sần.
+       heard: thuộc ngưỡi PATHISON
+LOW 0.70  plugin
+       said : Thuật ngữ plấc in, thuật ngữ plấc in.
+       heard: Phục ngữ bất in! Phục ngữ bất in!
+LOW 0.42  postgres
+       said : Thuật ngữ pốt gờ rét, thuật ngữ pốt gờ rét.
+       heard: Phục ngữ Phúc Gör Déc
+LOW 0.62  postgresql
+       said : Thuật ngữ pốt gờ rét kiu eo, thuật ngữ pốt gờ rét kiu eo.
+       heard: thuộc ngữ POOC-G-G-G-L thuộc ngữ POOC-G-G-G-G-L
+LOW 0.42  prefetch
+       said : Thuật ngữ pri phét, thuật ngữ pri phét.
+       heard: thuộc ngữ prefix
+LOW 0.53  protobuf
+       said : Thuật ngữ prô tô bấp, thuật ngữ prô tô bấp.
+       heard: Tục nữ PROTO BẠT!
+LOW 0.66  protocol buffers
+       said : Thuật ngữ prô tô côn bớp phơ, thuật ngữ prô tô côn bớp phơ.
+       heard: thuộc ngữ ProtoconBuffer thuộc ngữ ProtoconBuffer.
+LOW 0.68  publish
+       said : Thuật ngữ páp lít, thuật ngữ páp lít.
+       heard: thuộc ngữ public, thuộc ngữ public.
+LOW 0.60  purge
+       said : Thuật ngữ pớt, thuật ngữ pớt.
+       heard: Tục nữ phắc! Tục nữ phắc!
+LOW 0.59  px
+       said : Thuật ngữ pi ếch, thuật ngữ pi ếch.
+       heard: thuộc ngữ BX, thuộc ngữ BX.
+LOW 0.58  qps
+       said : Thuật ngữ kiu pi ét, thuật ngữ kiu pi ét.
+       heard: thuộc ngữ QPX, thuộc ngữ QPX.
+LOW 0.72  query
+       said : Thuật ngữ qui ri, thuật ngữ qui ri.
+       heard: Phật ngữ quý đi! Phật ngữ quý đi!
+LOW 0.55  quorum
+       said : Thuật ngữ cu o rầm, thuật ngữ cu o rầm.
+       heard: thuộc ngữ Ku-O-Ram
+LOW 0.70  rabbitmq
+       said : Thuật ngữ rá bít em kiu, thuật ngữ rá bít em kiu.
+       heard: thuộc ngữ rabbit enq, thuộc ngữ rabbit enq.
+LOW 0.72  rate limit
+       said : Thuật ngữ rết lim mít, thuật ngữ rết lim mít.
+       heard: thuộc ngữ trách limit, thuộc ngữ trách limit.
+LOW 0.68  rds
+       said : Thuật ngữ a đi ét, thuật ngữ a đi ét.
+       heard: thuộc ngữ ADX, thuộc ngữ ADX.
+LOW 0.66  reactive streams
+       said : Thuật ngữ ri ếch tiv xờ trim, thuật ngữ ri ếch tiv xờ trim.
+       heard: thuộc ngữ đi FTC Trim, thuộc ngữ đi FTC Trim.
+LOW 0.53  read committed
+       said : Thuật ngữ ri cơ mít tịt, thuật ngữ ri cơ mít tịt.
+       heard: thuộc ngữ đi cơ mích tịch
+LOW 0.67  reader
+       said : Thuật ngữ ri đơ, thuật ngữ ri đơ.
+       heard: thuộc ngưỡi đi đã, thuộc ngưỡi đi đã
+LOW 0.63  receive window
+       said : Thuật ngữ ri xiv uyn đô, thuật ngữ ri xiv uyn đô.
+       heard: thuộc ngữ đi 14 window, thuộc ngữ đi 14 window.
+LOW 0.66  redeem
+       said : Thuật ngữ ri đim, thuật ngữ ri đim.
+       heard: Phục nữ đi điên! Phục nữ đi điên!
+LOW 0.66  redeemed
+       said : Thuật ngữ ri đim, thuật ngữ ri đim.
+       heard: Phục nữ đi điên! Phục nữ đi điên!
+LOW 0.69  redis
+       said : Thuật ngữ rê đít, thuật ngữ rê đít.
+       heard: thuộc ngữ trái đích, thuộc ngữ trái đích.
+LOW 0.64  redlock
+       said : Thuật ngữ rét lóc, thuật ngữ rét lóc.
+       heard: Phục ngữ Jack Lock. Phục ngữ Jack Lock.
+LOW 0.68  reject
+       said : Thuật ngữ ri gét, thuật ngữ ri gét.
+       heard: thuộc ngữ đi giác, thuộc ngữ đi giác
+LOW 0.74  release
+       said : Thuật ngữ ri lít, thuật ngữ ri lít.
+       heard: thuộc ngữ đi lích, thuộc ngữ đi lích.
+LOW 0.61  remotion
+       said : Thuật ngữ ri mô sần, thuật ngữ ri mô sần.
+       heard: thuộc ngữ demotion, thuộc ngữ demotion.
+LOW 0.43  repeatable
+       said : Thuật ngữ ri pi tơ bồ, thuật ngữ ri pi tơ bồ.
+       heard: thuộc ngữ GP Turbo
+LOW 0.70  request
+       said : Thuật ngữ ri két, thuật ngữ ri két.
+       heard: Phục ngữ đi ghét! Phục ngữ đi ghét!
+LOW 0.70  resource
+       said : Thuật ngữ ri xọt, thuật ngữ ri xọt.
+       heard: thuộc ngữ đi sọc, thuộc ngữ đi sọc.
+LOW 0.64  responder
+       said : Thuật ngữ ri xờ pôn đơ, thuật ngữ ri xờ pôn đơ.
+       heard: thuộc ngưỡi đi sponder, thuộc ngưỡi đi sponder.
+LOW 0.45  response
+       said : Thuật ngữ ri xờ pôn, thuật ngữ ri xờ pôn.
+       heard: thuộc ngưỡi đi sợp hông
+LOW 0.42  rpc
+       said : Thuật ngữ a pi xi, thuật ngữ a pi xi.
+       heard: thuộc ngữ apc
+LOW 0.68  rps
+       said : Thuật ngữ a pi ét, thuật ngữ a pi ét.
+       heard: thuộc ngữ APS, thuộc ngữ APS.
+LOW 0.62  sdk
+       said : Thuật ngữ ét đi cây, thuật ngữ ét đi cây.
+       heard: thuộc ngữ x-dk thuộc ngữ x-dk.
+LOW 0.48  secret
+       said : Thuật ngữ xi cờ rịt, thuật ngữ xi cờ rịt.
+       heard: Phục ngữ si cơ địch
+LOW 0.64  security group
+       said : Thuật ngữ xi kiu ri ti gờ rúp, thuật ngữ xi kiu ri ti gờ rúp.
+       heard: thuộc ngữ security gờ đúc, thuộc ngữ security gờ đúc.
+LOW 0.70  select
+       said : Thuật ngữ xi lếch, thuật ngữ xi lếch.
+       heard: Phục ngữ si lết! Phục ngữ si lết!
+LOW 0.59  server
+       said : Thuật ngữ sơ vơ, thuật ngữ sơ vơ.
+       heard: Phục ngữ xa vâng! Phục ngữ xa vâng!
+LOW 0.65  shard
+       said : Thuật ngữ sát, thuật ngữ sát.
+       heard: Phục ngữ xác! Phục ngữ xác!
+LOW 0.71  shared
+       said : Thuật ngữ se, thuật ngữ se.
+       heard: Phục ngữ xe! Phục ngữ xe!
+LOW 0.71  sla
+       said : Thuật ngữ ét eo ây, thuật ngữ ét eo ây.
+       heard: thuộc ngữ xe way thuộc ngữ xe way
+LOW 0.70  slice
+       said : Thuật ngữ xlai, thuật ngữ xlai.
+       heard: thuộc ngữ slide, thuộc ngữ slide.
+LOW 0.46  slicing
+       said : Thuật ngữ xlai xinh, thuật ngữ xlai xinh.
+       heard: thuộc ngữ Slice in.
+LOW 0.61  slug
+       said : Thuật ngữ xờ lấc, thuật ngữ xờ lấc.
+       heard: Phúc nữ sư lực, phúc nữ sư lực
+LOW 0.71  snapshot
+       said : Thuật ngữ xnáp sót, thuật ngữ xnáp sót.
+       heard: Phục ngữ sắp xót! Phục ngữ sắp xót!
+LOW 0.59  sns
+       said : Thuật ngữ ét en ét, thuật ngữ ét en ét.
+       heard: thuộc ngữ FNF, thuộc ngữ FNF.
+LOW 0.64  sorted
+       said : Thuật ngữ xọt, thuật ngữ xọt.
+       heard: thuộc ngữ sau, thuộc ngữ sau
+LOW 0.64  source
+       said : Thuật ngữ xọt, thuật ngữ xọt.
+       heard: thuộc ngữ sau, thuộc ngữ sau
+LOW 0.64  split
+       said : Thuật ngữ xờ lít, thuật ngữ xờ lít.
+       heard: Bất ngưu sư lịch, bất ngưu sư lịch!
+LOW 0.68  ssd
+       said : Thuật ngữ ét ét đi, thuật ngữ ét ét đi.
+       heard: thuộc ngữ xx đi, thuộc ngữ xx đi.
+LOW 0.61  sse
+       said : Thuật ngữ ét ét i, thuật ngữ ét ét i.
+       heard: thuộc ngữ xxi, thuộc ngữ xxi.
+LOW 0.31  ssh
+       said : Thuật ngữ ét ét ếch, thuật ngữ ét ét ếch.
+       heard: thuộc ngữ XXX
+LOW 0.48  ssl
+       said : Thuật ngữ ét ét eo, thuật ngữ ét ét eo.
+       heard: Phục ngữ xxl, phục ngữ xxl.
+LOW 0.68  stateful
+       said : Thuật ngữ xtết phồ, thuật ngữ xtết phồ.
+       heard: thuộc nữ xếp vô, thuộc nữ xếp vô.
+LOW 0.60  stateless
+       said : Thuật ngữ xtết lét, thuật ngữ xtết lét.
+       heard: Phục ngữ sếp lát, phục ngữ sếp lát.
+LOW 0.71  status
+       said : Thuật ngữ xtê tợt, thuật ngữ xtê tợt.
+       heard: Phục ngữ xét tật! Phục ngữ xét tật!
+LOW 0.73  storage
+       said : Thuật ngữ xtô rịch, thuật ngữ xtô rịch.
+       heard: thuộc ngữ sóc địch, thuộc ngữ sóc địch.
+LOW 0.69  stream
+       said : Thuật ngữ xờ trim, thuật ngữ xờ trim.
+       heard: Phục ngữ sạch trím, Phục ngữ sạch trím.
+LOW 0.58  string
+       said : Thuật ngữ xờ trinh, thuật ngữ xờ trinh.
+       heard: Phục ngữ sạch tin! Phục ngữ sạch tin!
+LOW 0.72  stripe
+       said : Thuật ngữ xtrai, thuật ngữ xtrai.
+       heard: thuộc ngữ sai, thuộc ngữ sai.
+LOW 0.56  target group
+       said : Thuật ngữ ta get gờ rúp, thuật ngữ ta get gờ rúp.
+       heard: thuộc ngữ ta ghét gờ trúc
+LOW 0.55  test
+       said : Thuật ngữ tét, thuật ngữ tét.
+       heard: thuộc ngữ Tết
+LOW 0.55  tls
+       said : Thuật ngữ ti eo ét, thuật ngữ ti eo ét.
+       heard: Phục ngữ tlx, phục ngữ tlx.
+LOW 0.50  tracing
+       said : Thuật ngữ trây xinh, thuật ngữ trây xinh.
+       heard: Phục ngữ tây sinh!
+LOW 0.54  traffic
+       said : Thuật ngữ tra phích, thuật ngữ tra phích.
+       heard: Phục ngữ tra phít
+LOW 0.59  udp
+       said : Thuật ngữ diu đi pi, thuật ngữ diu đi pi.
+       heard: Phục ngữ GDP, Phục ngữ GDP.
+LOW 0.66  utf-8
+       said : Thuật ngữ diu ti ếch tám, thuật ngữ diu ti ếch tám.
+       heard: thuộc ngữ dưu tí x8, thuộc ngữ dưu tí x8.
+LOW 0.68  ux
+       said : Thuật ngữ diu ếch, thuật ngữ diu ếch.
+       heard: thuộc ngữ dưu ít, thuộc ngữ dưu ít.
+LOW 0.58  vacuum
+       said : Thuật ngữ va kiu um, thuật ngữ va kiu um.
+       heard: thuộc ngữ và kêu ung.
+LOW 0.47  webhook
+       said : Thuật ngữ oép húc, thuật ngữ oép húc.
+       heard: thuộc nữ web hút
+LOW 0.64  websocket
+       said : Thuật ngữ oép sóc két, thuật ngữ oép sóc két.
+       heard: Phục ngữ webshop kết! Phục ngữ webshop kết!
+LOW 0.57  worker
+       said : Thuật ngữ uốc cơ, thuật ngữ uốc cơ.
+       heard: thuật ngựu ca
+LOW 0.60  xml
+       said : Thuật ngữ ếch em eo, thuật ngữ ếch em eo.
+       heard: thuộc ngữ ít ML, thuộc ngữ ít ML.
